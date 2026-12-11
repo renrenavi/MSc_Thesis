@@ -31,6 +31,10 @@ python validation_harness/run_all.py       # synthetic-data checks
 python -m pytest tests
 ```
 
+## Licence
+
+Code: MIT (`LICENSE`). Charger inventory and other outputs: CC BY 4.0, with OpenStreetMap-derived parts under the ODbL; see `DATA-LICENSE.md`.
+
 ## Data credits
 
 OpenStreetMap data © OpenStreetMap contributors (ODbL 1.0). Population: WorldPop 2020 (CC BY 4.0), rescaled to the 2021 National Population and Housing Census (National Statistics Office, Nepal). Substations: Nepal Electricity Authority, *A Year in Review FY2024/25*. Charger records: OpenStreetMap, nepalevs.com, ev-nepal.com and chargingstationsnepal.com.
