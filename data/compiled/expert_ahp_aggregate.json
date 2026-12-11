@@ -1,0 +1,152 @@
+{
+  "label": "REAL data, EXPERT weights (E1, E2, E3, E5; n=4)",
+  "n_experts": 4,
+  "aggregation": "geometric mean of the triangular fuzzy numbers, bound by bound; Buckley's method",
+  "tfn_rule": "score k -> (k-1, k, k+1); 1 -> (1,1,1); 9 -> (8,9,9)",
+  "experts": [
+    {
+      "id": "E1",
+      "role": "charge-point operator",
+      "file": "data/expert_ahp/E1.json",
+      "consistency_ratio": 0.0842,
+      "acceptable": true,
+      "buckley_weights": {
+        "population_density": 0.0316,
+        "poi_density": 0.0488,
+        "road_centrality": 0.4052,
+        "grid_proximity": 0.4052,
+        "station_redundancy": 0.1091
+      }
+    },
+    {
+      "id": "E2",
+      "role": "anonymous industry expert",
+      "file": "data/expert_ahp/E2.json",
+      "consistency_ratio": 0.0253,
+      "acceptable": true,
+      "buckley_weights": {
+        "population_density": 0.0851,
+        "poi_density": 0.1761,
+        "road_centrality": 0.2626,
+        "grid_proximity": 0.4135,
+        "station_redundancy": 0.0627
+      }
+    },
+    {
+      "id": "E3",
+      "role": "anonymous industry expert",
+      "file": "data/expert_ahp/E3.json",
+      "consistency_ratio": 0.0153,
+      "acceptable": true,
+      "buckley_weights": {
+        "population_density": 0.0884,
+        "poi_density": 0.2782,
+        "road_centrality": 0.2937,
+        "grid_proximity": 0.1897,
+        "station_redundancy": 0.15
+      }
+    },
+    {
+      "id": "E5",
+      "role": "anonymous industry expert",
+      "file": "data/expert_ahp/E5.json",
+      "consistency_ratio": 0.0626,
+      "acceptable": true,
+      "buckley_weights": {
+        "population_density": 0.0843,
+        "poi_density": 0.1818,
+        "road_centrality": 0.2435,
+        "grid_proximity": 0.4388,
+        "station_redundancy": 0.0516
+      }
+    }
+  ],
+  "experts_above_cr_limit": [],
+  "aggregate_consistency": {
+    "n": 5,
+    "lambda_max": 5.039210067850197,
+    "consistency_index": 0.009802516962549301,
+    "random_index": 1.12,
+    "consistency_ratio": 0.008752247287990447,
+    "acceptable": true
+  },
+  "weights": {
+    "population_density": 0.07175790116388786,
+    "poi_density": 0.154933140264125,
+    "road_centrality": 0.3158862279296589,
+    "grid_proximity": 0.36616814969800493,
+    "station_redundancy": 0.09125458094432327
+  },
+  "comparisons": [
+    [
+      "grid_proximity",
+      "station_redundancy",
+      2.9906975624424406,
+      4.161791450287817,
+      5.243610795028083
+    ],
+    [
+      "poi_density",
+      "grid_proximity",
+      0.28867513459481287,
+      0.39640237166757364,
+      0.5533409598501609
+    ],
+    [
+      "poi_density",
+      "road_centrality",
+      0.3333333333333333,
+      0.40824829046386296,
+      0.5946035575013605
+    ],
+    [
+      "poi_density",
+      "station_redundancy",
+      1.0466351393921056,
+      1.5650845800732873,
+      2.114742526881128
+    ],
+    [
+      "population_density",
+      "grid_proximity",
+      0.17909498863725695,
+      0.223606797749979,
+      0.30739407647563216
+    ],
+    [
+      "population_density",
+      "poi_density",
+      0.25,
+      0.3333333333333333,
+      0.5
+    ],
+    [
+      "population_density",
+      "road_centrality",
+      0.18257418583505536,
+      0.2259005009024612,
+      0.2984745896009822
+    ],
+    [
+      "population_density",
+      "station_redundancy",
+      0.5773502691896258,
+      0.8801117367933934,
+      1.3160740129524926
+    ],
+    [
+      "road_centrality",
+      "grid_proximity",
+      0.537284965911771,
+      0.7598356856515925,
+      1.1066819197003217
+    ],
+    [
+      "road_centrality",
+      "station_redundancy",
+      2.5900200641113513,
+      3.7224194364083982,
+      4.786739858690797
+    ]
+  ]
+}

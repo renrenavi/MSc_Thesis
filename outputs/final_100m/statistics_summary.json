@@ -1,0 +1,203 @@
+{
+  "note": "REAL data, EXPERT weights (E1, E2, E3, E5; n=4) -- provisional until all expert forms are in",
+  "data_type": "REAL data, EXPERT weights (E1, E2, E3, E5; n=4)",
+  "grid_cell_size_m": 100.0,
+  "equity_zones": "21 municipalities of the three valley districts (OSM admin_level 7)",
+  "demand_weighting": {
+    "population": 0.7,
+    "poi": 0.3,
+    "form": "w_population * minmax(population) + w_poi * minmax(POI density)",
+    "status": "modelling assumption, see docs/decisions.md"
+  },
+  "grid_proximity_proxy": {
+    "max_distance_m": 2500.0,
+    "distance": "straight line from the cell centre to the nearest substation",
+    "status": "proxy for grid-connection feasibility, not a network model"
+  },
+  "optimiser_budget": {
+    "setting": "final",
+    "pop_size": 60,
+    "n_generations": 200
+  },
+  "weights": {
+    "file": "data\\compiled\\expert_ahp_aggregate.json",
+    "label": "REAL data, EXPERT weights (E1, E2, E3, E5; n=4)"
+  },
+  "design": {
+    "stations_per_solution": 40,
+    "n_seeds": 30,
+    "n_eligible_sites": 15487,
+    "evaluations_per_method_and_seed": 24120,
+    "metric": "hypervolume in the (coverage %, Gini) plane, reference point (coverage 0 %, Gini 1); larger is better, maximum 100",
+    "improvement_formula": "100 * (mean HV of nsga2 - mean HV of random_search) / mean HV of random_search",
+    "random_search": "random feasible solutions with the same number of stations and the same number of evaluations as nsga2; hypervolume of their non-dominated subset",
+    "confidence_intervals": "95 %, Student's t over the seeds; improvement: 95 % bootstrap percentile interval, 10,000 resamples of the seeds",
+    "test": "Wilcoxon signed-rank test on per-seed hypervolume differences (two-sided)"
+  },
+  "hypervolume": {
+    "nsga2": {
+      "mean": 17.282616392561128,
+      "sd": 0.27386798931879913,
+      "ci95_low": 17.180352404687888,
+      "ci95_high": 17.384880380434367,
+      "min": 16.83344673221763,
+      "max": 17.91867268161185,
+      "n": 30
+    },
+    "nsga2_unseeded": {
+      "mean": 15.507409565338175,
+      "sd": 0.3229893244314871,
+      "ci95_low": 15.386803369488105,
+      "ci95_high": 15.628015761188246,
+      "min": 14.967872333386342,
+      "max": 16.181386221448165,
+      "n": 30
+    },
+    "random_search": {
+      "mean": 9.895593065039565,
+      "sd": 0.16847764124581746,
+      "ci95_low": 9.832682479891847,
+      "ci95_high": 9.958503650187282,
+      "min": 9.562484976217789,
+      "max": 10.274385928935246,
+      "n": 30
+    }
+  },
+  "best_coverage_pct": {
+    "nsga2": {
+      "mean": 28.072217110275613,
+      "sd": 0.0036929314415906677,
+      "ci95_low": 28.070838147012697,
+      "ci95_high": 28.07359607353853,
+      "min": 28.071435844598202,
+      "max": 28.091495590866227,
+      "n": 30
+    },
+    "nsga2_unseeded": {
+      "mean": 24.31664688656969,
+      "sd": 0.3511373913311466,
+      "ci95_low": 24.18553002980141,
+      "ci95_high": 24.44776374333797,
+      "min": 23.746689492767295,
+      "max": 25.075638589915854,
+      "n": 30
+    },
+    "random_search": {
+      "mean": 17.59306829547271,
+      "sd": 0.3476711758472389,
+      "ci95_low": 17.463245744837444,
+      "ci95_high": 17.722890846107973,
+      "min": 17.014847849511632,
+      "max": 18.24847938233971,
+      "n": 30
+    }
+  },
+  "best_gini": {
+    "nsga2": {
+      "mean": 0.35466364894053115,
+      "sd": 0.012805720780893858,
+      "ci95_low": 0.34988191421533466,
+      "ci95_high": 0.35944538366572765,
+      "min": 0.32184304265310587,
+      "max": 0.37390635116857285,
+      "n": 30
+    },
+    "nsga2_unseeded": {
+      "mean": 0.34925955956167587,
+      "sd": 0.012899166060737998,
+      "ci95_low": 0.3444429317955345,
+      "ci95_high": 0.35407618732781726,
+      "min": 0.32184304265310587,
+      "max": 0.37044830381542593,
+      "n": 30
+    },
+    "random_search": {
+      "mean": 0.4184536455566724,
+      "sd": 0.010337384836595579,
+      "ci95_low": 0.4145936026206575,
+      "ci95_high": 0.42231368849268736,
+      "min": 0.3847369785117011,
+      "max": 0.43237701478820983,
+      "n": 30
+    }
+  },
+  "front_size": {
+    "nsga2": {
+      "mean": 69.66666666666667,
+      "sd": 7.840361239625129,
+      "ci95_low": 66.73902766539031,
+      "ci95_high": 72.59430566794303,
+      "min": 52.0,
+      "max": 86.0,
+      "n": 30
+    },
+    "nsga2_unseeded": {
+      "mean": 55.53333333333333,
+      "sd": 6.4043806846581965,
+      "ci95_low": 53.14189828354692,
+      "ci95_high": 57.92476838311974,
+      "min": 37.0,
+      "max": 68.0,
+      "n": 30
+    },
+    "random_search": {
+      "mean": 11.166666666666666,
+      "sd": 3.006697504747937,
+      "ci95_low": 10.04394736701852,
+      "ci95_high": 12.289385966314812,
+      "min": 6.0,
+      "max": 18.0,
+      "n": 30
+    }
+  },
+  "nsga2_improvement_over_random_search_pct": {
+    "value": 74.64962715190258,
+    "ci95_low": 73.24801373406622,
+    "ci95_high": 76.08540084739042
+  },
+  "comparisons": {
+    "nsga2_unseeded_vs_random_search": {
+      "improvement_pct": 56.710259439878996,
+      "ci95_low": 55.22441186984684,
+      "ci95_high": 58.217562835451695,
+      "wilcoxon_p_value": 1.862645149230957e-09,
+      "seeds_where_first_is_better": 30,
+      "n_seeds": 30
+    },
+    "nsga2_seeded_vs_unseeded": {
+      "improvement_pct": 11.447474961845705,
+      "ci95_low": 10.418546084125794,
+      "ci95_high": 12.44859103137586,
+      "wilcoxon_p_value": 1.862645149230957e-09,
+      "seeds_where_first_is_better": 30,
+      "n_seeds": 30
+    },
+    "nsga2_seeded_vs_random_search": {
+      "improvement_pct": 74.64962715190258,
+      "ci95_low": 73.24801373406622,
+      "ci95_high": 76.08540084739042,
+      "wilcoxon_p_value": 1.862645149230957e-09,
+      "seeds_where_first_is_better": 30,
+      "n_seeds": 30
+    }
+  },
+  "wilcoxon_signed_rank": {
+    "statistic": 0.0,
+    "p_value": 1.862645149230957e-09,
+    "seeds_where_nsga2_is_better": 30
+  },
+  "single_point_methods": {
+    "greedy": {
+      "coverage_pct": 28.071435844598202,
+      "gini": 0.6470446676046214,
+      "hypervolume_of_the_single_point": 9.907962969345704
+    },
+    "exact_coverage_optimum": {
+      "coverage_pct": 15.878794615868372,
+      "gini": 0.6210382000542085,
+      "proven_optimal": false,
+      "hypervolume_of_the_single_point": 6.017456588599021
+    }
+  },
+  "runtime_seconds": 9991.2
+}

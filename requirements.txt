@@ -1,0 +1,29 @@
+# Core stack -- everything this project actually depends on today.
+# (Verified installable in the original build sandbox; will also install
+# anywhere with normal PyPI access.)
+numpy
+pandas
+scipy
+scikit-learn
+networkx
+matplotlib
+requests
+tifffile
+imagecodecs   # LZW decoding for the WorldPop GeoTIFF (scripts/fetch_worldpop.py)
+osmium        # only for scripts/fetch_osm_geofabrik.py (reads the Geofabrik .osm.pbf extract)
+
+# --- Optional, for when you have a machine with normal package access ---
+# The thesis methodology (Section 9) names these specifically. Nothing in
+# this codebase requires them -- geo_utils.py/fuzzy_ahp.py/nsga2.py were
+# written from scratch to avoid needing them -- but if you have them
+# available locally and prefer the "standard" libraries for anything you
+# build on top of this:
+#   osmnx        (OSM data access -- fetch_osm_data.py uses requests + the
+#                  Overpass API directly instead, same underlying data)
+#   geopandas    (vector data handling)
+#   rasterio     (raster I/O -- fetch_worldpop.py uses tifffile + hand-rolled
+#                  GeoTIFF tag parsing instead)
+#   shapely      (geometry ops -- geo_utils.py hand-rolls point-in-polygon,
+#                  UTM projection, and haversine distance instead)
+#   pyproj       (projections -- see geo_utils.wgs84_to_utm45n)
+#   pymoo        (NSGA-II -- src/nsga2.py is a from-scratch implementation)

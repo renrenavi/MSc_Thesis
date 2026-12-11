@@ -1,0 +1,10 @@
+{
+  "label": "REAL data, EQUAL weights 0.2 each (sensitivity)",
+  "weights": {
+    "population_density": 0.2,
+    "poi_density": 0.2,
+    "road_centrality": 0.2,
+    "grid_proximity": 0.2,
+    "station_redundancy": 0.2
+  }
+}

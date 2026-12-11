@@ -1,0 +1,66 @@
+{
+  "expert": "E4",
+  "role": "anonymous industry expert",
+  "received": "2026-12-01",
+  "note": "anonymous; recruited via E1; CR 0.140 > 0.10, EXCLUDED from aggregate (kept outside data/expert_ahp)",
+  "scale": "Saaty 1-9; the winner is judged score-times as important as the other criterion; Equal = 1",
+  "criteria_codes": {
+    "P": "population_density",
+    "A": "poi_density",
+    "R": "road_centrality",
+    "G": "grid_proximity",
+    "E": "station_redundancy"
+  },
+  "answers": [
+    {
+      "pair": "P-A",
+      "winner": "A",
+      "score": 3
+    },
+    {
+      "pair": "P-R",
+      "winner": "R",
+      "score": 2
+    },
+    {
+      "pair": "P-G",
+      "winner": "P",
+      "score": 2
+    },
+    {
+      "pair": "P-E",
+      "winner": "E",
+      "score": 2
+    },
+    {
+      "pair": "A-R",
+      "winner": "A",
+      "score": 2
+    },
+    {
+      "pair": "A-G",
+      "winner": "A",
+      "score": 3
+    },
+    {
+      "pair": "A-E",
+      "winner": "A",
+      "score": 4
+    },
+    {
+      "pair": "R-G",
+      "winner": "R",
+      "score": 2
+    },
+    {
+      "pair": "R-E",
+      "winner": "R",
+      "score": 4
+    },
+    {
+      "pair": "G-E",
+      "winner": "G",
+      "score": 4
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "data_type": "REAL data, EXPERT weights (E1, E2, E3, E5; n=4)",
+  "note": "REAL data, EXPERT weights (E1, E2, E3, E5; n=4) -- provisional until all expert forms are in",
+  "layouts": {
+    "highest_coverage": {
+      "front_index": 79,
+      "coverage_pct": 28.07143584459822,
+      "gini": 0.6470446676046214,
+      "residents_covered": 756794.1704081984,
+      "residents_covered_pct": 25.517260834105294,
+      "n_stations": 40,
+      "stations_in_kmc": 24,
+      "stations_by_municipality": {
+        "Madhyapur Thimi Municipality": 1,
+        "Bhaktapur Municipality": 1,
+        "Lalitpur Metropolitan City": 6,
+        "Kirtipur Municipality": 1,
+        "Kathmandu Metropolitan City": 24,
+        "Tarakeshwar Municipality": 1,
+        "Tokha Municipality": 2,
+        "Budhanilkantha Municipality": 1,
+        "Gokarneshwar Municipality": 3
+      },
+      "municipalities_at_zero": 9
+    },
+    "compromise": {
+      "front_index": 40,
+      "coverage_pct": 23.19585606793967,
+      "gini": 0.4251505093557865,
+      "residents_covered": 657387.9059784339,
+      "residents_covered_pct": 22.16552309988071,
+      "n_stations": 40,
+      "stations_in_kmc": 15,
+      "stations_by_municipality": {
+        "Madhyapur Thimi Municipality": 2,
+        "Bhaktapur Municipality": 1,
+        "Suryabinayak Municipality": 2,
+        "Lalitpur Metropolitan City": 4,
+        "Mahalaxmi Municipality": 1,
+        "Chandragiri Municipality": 3,
+        "Kirtipur Municipality": 1,
+        "Kathmandu Metropolitan City": 15,
+        "Nagarjun Municipality": 3,
+        "Tarakeshwar Municipality": 1,
+        "Tokha Municipality": 2,
+        "Budhanilkantha Municipality": 1,
+        "Gokarneshwar Municipality": 2,
+        "Kageshwori Manohara Municipality": 2
+      },
+      "municipalities_at_zero": 7
+    },
+    "most_equitable": {
+      "front_index": 0,
+      "coverage_pct": 15.123213308150731,
+      "gini": 0.31446615190344396,
+      "residents_covered": 436502.0287275187,
+      "residents_covered_pct": 14.717787949725402,
+      "n_stations": 39,
+      "stations_in_kmc": 8,
+      "stations_by_municipality": {
+        "Madhyapur Thimi Municipality": 2,
+        "Bhaktapur Municipality": 3,
+        "Suryabinayak Municipality": 3,
+        "Changunarayan Municipality": 4,
+        "Lalitpur Metropolitan City": 3,
+        "Mahalaxmi Municipality": 2,
+        "Chandragiri Municipality": 4,
+        "Kirtipur Municipality": 1,
+        "Kathmandu Metropolitan City": 8,
+        "Nagarjun Municipality": 1,
+        "Tarakeshwar Municipality": 1,
+        "Tokha Municipality": 1,
+        "Budhanilkantha Municipality": 2,
+        "Gokarneshwar Municipality": 2,
+        "Kageshwori Manohara Municipality": 2
+      },
+      "municipalities_at_zero": 6
+    }
+  },
+  "today": {
+    "n_sites": 74,
+    "coverage_pct": 26.358982156284828,
+    "gini": 0.5827405099004973,
+    "residents_covered": 730866.7521764408,
+    "residents_covered_pct": 24.64305128064395,
+    "sites_in_kmc": 39,
+    "front_layouts_dominating_it": [
+      {
+        "front_index": 61,
+        "coverage_pct": 26.390767268549443,
+        "gini": 0.5143332121857457
+      },
+      {
+        "front_index": 62,
+        "coverage_pct": 26.467360134993555,
+        "gini": 0.5159549738581214
+      },
+      {
+        "front_index": 63,
+        "coverage_pct": 26.623304715382563,
+        "gini": 0.5253876519087801
+      },
+      {
+        "front_index": 64,
+        "coverage_pct": 26.68622909482495,
+        "gini": 0.5301020691803962
+      },
+      {
+        "front_index": 65,
+        "coverage_pct": 27.00118630793396,
+        "gini": 0.5419070035136859
+      },
+      {
+        "front_index": 66,
+        "coverage_pct": 27.01450594071302,
+        "gini": 0.5469663141715473
+      },
+      {
+        "front_index": 67,
+        "coverage_pct": 27.04529365626524,
+        "gini": 0.5494730140136481
+      },
+      {
+        "front_index": 68,
+        "coverage_pct": 27.132921103837432,
+        "gini": 0.558120879509577
+      },
+      {
+        "front_index": 69,
+        "coverage_pct": 27.20846391207165,
+        "gini": 0.5581969851659332
+      },
+      {
+        "front_index": 70,
+        "coverage_pct": 27.292449823340203,
+        "gini": 0.5680265760654661
+      },
+      {
+        "front_index": 71,
+        "coverage_pct": 27.343675212735835,
+        "gini": 0.5682006059911673
+      },
+      {
+        "front_index": 72,
+        "coverage_pct": 27.449622888826617,
+        "gini": 0.575110041615627
+      }
+    ],
+    "dominated_by_named_layout": {
+      "highest_coverage": false,
+      "compromise": false,
+      "most_equitable": false
+    }
+  },
+  "grid_proximity_proxy": [
+    {
+      "proxy_m": 1000.0,
+      "eligible_sites": 4489,
+      "unservable_municipalities": [
+        "Madhyapur Thimi Municipality",
+        "Bagmati",
+        "Mahankal",
+        "Konjyosom",
+        "Godawari",
+        "Mahalaxmi Municipality",
+        "Dakshinkali Municipality",
+        "Tarakeshwar Municipality",
+        "Tokha Municipality",
+        "Shankharapur"
+      ],
+      "coverage_max_pct": 24.409909814723356,
+      "lowest_gini": 0.5401654555547112
+    },
+    {
+      "proxy_m": 2500.0,
+      "eligible_sites": 15487,
+      "unservable_municipalities": [
+        "Bagmati",
+        "Mahankal",
+        "Konjyosom",
+        "Godawari",
+        "Dakshinkali Municipality",
+        "Shankharapur"
+      ],
+      "coverage_max_pct": 28.071435844598202,
+      "lowest_gini": 0.31446615190344396
+    },
+    {
+      "proxy_m": 5000.0,
+      "eligible_sites": 30006,
+      "unservable_municipalities": [
+        "Bagmati",
+        "Mahankal",
+        "Konjyosom"
+      ],
+      "coverage_max_pct": 28.57801877451489,
+      "lowest_gini": 0.2575364891793531
+    }
+  ],
+  "compromise_shared_with_previous": {
+    "previous": "outputs/final_100m_E1_2026-11-05",
+    "n_new": 40,
+    "n_previous": 40,
+    "exact_cell": 15,
+    "new_with_previous_within_500m": 26,
+    "new_with_previous_within_1km": 35,
+    "previous_with_new_within_500m": 25,
+    "previous_with_new_within_1km": 34
+  },
+  "service_radius_m": 500.0,
+  "residents_total_on_grid": 2965812.730952295
+}

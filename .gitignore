@@ -1,0 +1,34 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# frozen copies of earlier outputs (kept on disk, not versioned)
+outputs_baseline_*/
+
+# large rasters and temp downloads
+*.tif
+*.tiff
+*.tmp
+
+# OSM country extracts (re-downloadable; see data/SOURCES.md)
+*.pbf
+*.part
+
+# 60 MB; re-creatable with scripts/fetch_osm_geofabrik.py (checksum in data/SOURCES.md)
+data/raw/osm/building_footprints.csv
+data/raw/osm_study_area/building_footprints.csv
+
+# NEA annual report (re-downloadable; URL and checksum in data/SOURCES.md)
+data/raw/nea/*.pdf
+data/raw/iset/*.pdf
+
+# run logs
+logs/
+logs_r*/
+
+# raw inputs are re-created with the scripts in scripts/ (see data/SOURCES.md)
+data/raw/
+docs/
+CLAUDE.md

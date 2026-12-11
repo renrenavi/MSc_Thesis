@@ -1,0 +1,599 @@
+{
+  "note": "Weight sensitivity: one front per weight set, same layers and settings.",
+  "grid_cell_size_m": 100,
+  "sets": [
+    {
+      "set": "expert",
+      "label": "REAL data, EXPERT weights (E1, E2, E3, E5; n=4)",
+      "weights": {
+        "population_density": 0.07160817814179621,
+        "poi_density": 0.15471315651221912,
+        "road_centrality": 0.315088059613783,
+        "grid_proximity": 0.3668053684926941,
+        "station_redundancy": 0.09178523723950706
+      },
+      "eligible_sites": 15487,
+      "front_size": 80,
+      "coverage_range_pct": [
+        15.123213308150731,
+        28.071435844598202
+      ],
+      "gini_range": [
+        0.31446615190344396,
+        0.6470446676046214
+      ],
+      "compromise": {
+        "coverage_pct": 23.19585606793967,
+        "residents_covered_pct": 22.16552309988071,
+        "gini": 0.4251505093557865,
+        "n_stations": 40,
+        "stations_in_kmc": 15
+      },
+      "existing_sites": {
+        "n_sites": 74,
+        "coverage_pct": 26.358982156284828,
+        "gini": 0.5827405099004973,
+        "dominated_by_front": true
+      },
+      "plausibility_without_redundancy": {
+        "all_study_area": {
+          "n": 74,
+          "observed": 0.6006711084184045,
+          "random": 0.42059375176222064,
+          "z": 8.934864076278878,
+          "percentile": 100.0,
+          "p": 9.999000099990002e-05
+        },
+        "eligible": {
+          "n": 66,
+          "observed": 0.6011515215655767,
+          "random": 0.5776493795153478,
+          "z": 2.025735761118232,
+          "percentile": 97.97,
+          "p": 0.020397960203979604
+        }
+      }
+    },
+    {
+      "set": "equal",
+      "label": "REAL data, EQUAL weights 0.2 each (sensitivity)",
+      "weights": {
+        "population_density": 0.2,
+        "poi_density": 0.2,
+        "road_centrality": 0.2,
+        "grid_proximity": 0.2,
+        "station_redundancy": 0.2
+      },
+      "eligible_sites": 14907,
+      "front_size": 88,
+      "coverage_range_pct": [
+        16.2623963726592,
+        28.029632805279352
+      ],
+      "gini_range": [
+        0.3470992021609248,
+        0.6455398527365744
+      ],
+      "compromise": {
+        "coverage_pct": 23.548468827869755,
+        "residents_covered_pct": 22.54615512047496,
+        "gini": 0.43086839117192544,
+        "n_stations": 40,
+        "stations_in_kmc": 13
+      },
+      "existing_sites": {
+        "n_sites": 74,
+        "coverage_pct": 26.358982156284828,
+        "gini": 0.5827405099004973,
+        "dominated_by_front": true
+      },
+      "plausibility_without_redundancy": {
+        "all_study_area": {
+          "n": 74,
+          "observed": 0.4644140226589914,
+          "random": 0.28297871070079134,
+          "z": 12.264536661933686,
+          "percentile": 100.0,
+          "p": 9.999000099990002e-05
+        },
+        "eligible": {
+          "n": 67,
+          "observed": 0.46382243781594223,
+          "random": 0.41707694492463626,
+          "z": 4.739778710089944,
+          "percentile": 100.0,
+          "p": 9.999000099990002e-05
+        }
+      }
+    },
+    {
+      "set": "placeholder",
+      "label": "REAL data, PLACEHOLDER AHP weights (sensitivity)",
+      "weights": {
+        "population_density": 0.2711296403281584,
+        "poi_density": 0.2052314995162855,
+        "road_centrality": 0.15152623638844892,
+        "grid_proximity": 0.26216818159546507,
+        "station_redundancy": 0.10994444217164204
+      },
+      "eligible_sites": 16635,
+      "front_size": 71,
+      "coverage_range_pct": [
+        16.4700815363884,
+        28.16760606700589
+      ],
+      "gini_range": [
+        0.32040613525974554,
+        0.646560442959516
+      ],
+      "compromise": {
+        "coverage_pct": 23.399963018456443,
+        "residents_covered_pct": 21.996811628823014,
+        "gini": 0.41495185020801034,
+        "n_stations": 40,
+        "stations_in_kmc": 17
+      },
+      "existing_sites": {
+        "n_sites": 74,
+        "coverage_pct": 26.358982156284828,
+        "gini": 0.5827405099004973,
+        "dominated_by_front": true
+      },
+      "plausibility_without_redundancy": {
+        "all_study_area": {
+          "n": 74,
+          "observed": 0.477496297646496,
+          "random": 0.2862382744266247,
+          "z": 13.995240547414356,
+          "percentile": 100.0,
+          "p": 9.999000099990002e-05
+        },
+        "eligible": {
+          "n": 67,
+          "observed": 0.4791445991176519,
+          "random": 0.4090430617417699,
+          "z": 7.174195533250767,
+          "percentile": 100.0,
+          "p": 9.999000099990002e-05
+        }
+      }
+    },
+    {
+      "set": "expert_without_E",
+      "label": "REAL data, EXPERT weights without distance-from-chargers (E1, E2, E3, E5; n=4) (sensitivity)",
+      "weights": {
+        "population_density": 0.07896370056913753,
+        "poi_density": 0.17049124762039938,
+        "road_centrality": 0.3476069549356433,
+        "grid_proximity": 0.40293809687481974,
+        "station_redundancy": 0.0
+      },
+      "eligible_sites": 16901,
+      "front_size": 60,
+      "coverage_range_pct": [
+        17.624710446953017,
+        28.16760606700589
+      ],
+      "gini_range": [
+        0.3604043251038327,
+        0.646560442959516
+      ],
+      "compromise": {
+        "coverage_pct": 25.540876646746053,
+        "residents_covered_pct": 23.637614508892785,
+        "gini": 0.46388309765874347,
+        "n_stations": 40,
+        "stations_in_kmc": 18
+      },
+      "existing_sites": {
+        "n_sites": 74,
+        "coverage_pct": 26.358982156284828,
+        "gini": 0.5827405099004973,
+        "dominated_by_front": true
+      },
+      "plausibility_without_redundancy": {
+        "all_study_area": {
+          "n": 74,
+          "observed": 0.6001512949129643,
+          "random": 0.420209590107871,
+          "z": 8.94275180768204,
+          "percentile": 100.0,
+          "p": 9.999000099990002e-05
+        },
+        "eligible": {
+          "n": 66,
+          "observed": 0.6006170468092669,
+          "random": 0.5773099720420235,
+          "z": 2.0329597051778427,
+          "percentile": 98.0,
+          "p": 0.020097990200979902
+        }
+      }
+    }
+  ],
+  "compromise_overlap": {
+    "pairwise": {
+      "expert & equal": {
+        "shared": 14,
+        "jaccard": 0.212
+      },
+      "expert & placeholder": {
+        "shared": 17,
+        "jaccard": 0.27
+      },
+      "expert & expert_without_E": {
+        "shared": 20,
+        "jaccard": 0.333
+      },
+      "equal & placeholder": {
+        "shared": 14,
+        "jaccard": 0.212
+      },
+      "equal & expert_without_E": {
+        "shared": 17,
+        "jaccard": 0.27
+      },
+      "placeholder & expert_without_E": {
+        "shared": 20,
+        "jaccard": 0.333
+      }
+    },
+    "in_all_sets": 10
+  },
+  "sites_in_every_front": {
+    "n": 27,
+    "sites": [
+      {
+        "cell_index": 17208,
+        "lat": 27.74623,
+        "lon": 85.30564,
+        "municipality": "Tarakeshwar Municipality",
+        "in_every_compromise": true,
+        "share_of_front_solutions": {
+          "expert": 0.537,
+          "equal": 0.568,
+          "placeholder": 0.648,
+          "expert_without_E": 0.867
+        }
+      },
+      {
+        "cell_index": 19307,
+        "lat": 27.74025,
+        "lon": 85.33312,
+        "municipality": "Kathmandu Metropolitan City",
+        "in_every_compromise": false,
+        "share_of_front_solutions": {
+          "expert": 0.388,
+          "equal": 0.477,
+          "placeholder": 0.507,
+          "expert_without_E": 0.867
+        }
+      },
+      {
+        "cell_index": 19587,
+        "lat": 27.73907,
+        "lon": 85.31083,
+        "municipality": "Tokha Municipality",
+        "in_every_compromise": false,
+        "share_of_front_solutions": {
+          "expert": 0.537,
+          "equal": 0.568,
+          "placeholder": 0.268,
+          "expert_without_E": 0.817
+        }
+      },
+      {
+        "cell_index": 19596,
+        "lat": 27.73919,
+        "lon": 85.31995,
+        "municipality": "Tokha Municipality",
+        "in_every_compromise": false,
+        "share_of_front_solutions": {
+          "expert": 0.438,
+          "equal": 0.568,
+          "placeholder": 0.606,
+          "expert_without_E": 0.85
+        }
+      },
+      {
+        "cell_index": 22029,
+        "lat": 27.73188,
+        "lon": 85.31297,
+        "municipality": "Kathmandu Metropolitan City",
+        "in_every_compromise": false,
+        "share_of_front_solutions": {
+          "expert": 0.362,
+          "equal": 0.5,
+          "placeholder": 0.127,
+          "expert_without_E": 0.683
+        }
+      },
+      {
+        "cell_index": 22074,
+        "lat": 27.73243,
+        "lon": 85.3586,
+        "municipality": "Budhanilkantha Municipality",
+        "in_every_compromise": false,
+        "share_of_front_solutions": {
+          "expert": 0.537,
+          "equal": 0.068,
+          "placeholder": 0.648,
+          "expert_without_E": 0.85
+        }
+      },
+      {
+        "cell_index": 22349,
+        "lat": 27.73121,
+        "lon": 85.33225,
+        "municipality": "Kathmandu Metropolitan City",
+        "in_every_compromise": false,
+        "share_of_front_solutions": {
+          "expert": 0.537,
+          "equal": 0.386,
+          "placeholder": 0.549,
+          "expert_without_E": 0.867
+        }
+      },
+      {
+        "cell_index": 22923,
+        "lat": 27.72905,
+        "lon": 85.30287,
+        "municipality": "Kathmandu Metropolitan City",
+        "in_every_compromise": true,
+        "share_of_front_solutions": {
+          "expert": 0.537,
+          "equal": 0.568,
+          "placeholder": 0.648,
+          "expert_without_E": 0.833
+        }
+      },
+      {
+        "cell_index": 25049,
+        "lat": 27.72282,
+        "lon": 85.31006,
+        "municipality": "Kathmandu Metropolitan City",
+        "in_every_compromise": false,
+        "share_of_front_solutions": {
+          "expert": 0.537,
+          "equal": 0.045,
+          "placeholder": 0.169,
+          "expert_without_E": 0.867
+        }
+      },
+      {
+        "cell_index": 25412,
+        "lat": 27.72253,
+        "lon": 85.36078,
+        "municipality": "Kathmandu Metropolitan City",
+        "in_every_compromise": false,
+        "share_of_front_solutions": {
+          "expert": 0.537,
+          "equal": 0.239,
+          "placeholder": 0.62,
+          "expert_without_E": 0.867
+        }
+      },
+      {
+        "cell_index": 26016,
+        "lat": 27.72037,
+        "lon": 85.3314,
+        "municipality": "Kathmandu Metropolitan City",
+        "in_every_compromise": true,
+        "share_of_front_solutions": {
+          "expert": 0.537,
+          "equal": 0.568,
+          "placeholder": 0.648,
+          "expert_without_E": 0.867
+        }
+      },
+      {
+        "cell_index": 26348,
+        "lat": 27.71965,
+        "lon": 85.34662,
+        "municipality": "Kathmandu Metropolitan City",
+        "in_every_compromise": true,
+        "share_of_front_solutions": {
+          "expert": 0.537,
+          "equal": 0.568,
+          "placeholder": 0.648,
+          "expert_without_E": 0.867
+        }
+      },
+      {
+        "cell_index": 26623,
+        "lat": 27.7182,
+        "lon": 85.30101,
+        "municipality": "Kathmandu Metropolitan City",
+        "in_every_compromise": false,
+        "share_of_front_solutions": {
+          "expert": 0.5,
+          "equal": 0.466,
+          "placeholder": 0.577,
+          "expert_without_E": 0.7
+        }
+      },
+      {
+        "cell_index": 27898,
+        "lat": 27.7147,
+        "lon": 85.31019,
+        "municipality": "Kathmandu Metropolitan City",
+        "in_every_compromise": false,
+        "share_of_front_solutions": {
+          "expert": 0.537,
+          "equal": 0.409,
+          "placeholder": 0.634,
+          "expert_without_E": 0.867
+        }
+      },
+      {
+        "cell_index": 32381,
+        "lat": 27.70225,
+        "lon": 85.32559,
+        "municipality": "Kathmandu Metropolitan City",
+        "in_every_compromise": true,
+        "share_of_front_solutions": {
+          "expert": 0.463,
+          "equal": 0.466,
+          "placeholder": 0.648,
+          "expert_without_E": 0.867
+        }
+      },
+      {
+        "cell_index": 35614,
+        "lat": 27.69318,
+        "lon": 85.32167,
+        "municipality": "Kathmandu Metropolitan City",
+        "in_every_compromise": false,
+        "share_of_front_solutions": {
+          "expert": 0.212,
+          "equal": 0.239,
+          "placeholder": 0.296,
+          "expert_without_E": 0.35
+        }
+      },
+      {
+        "cell_index": 36598,
+        "lat": 27.69059,
+        "lon": 85.33185,
+        "municipality": "Kathmandu Metropolitan City",
+        "in_every_compromise": true,
+        "share_of_front_solutions": {
+          "expert": 0.537,
+          "equal": 0.568,
+          "placeholder": 0.648,
+          "expert_without_E": 0.867
+        }
+      },
+      {
+        "cell_index": 37198,
+        "lat": 27.68845,
+        "lon": 85.30451,
+        "municipality": "Lalitpur Metropolitan City",
+        "in_every_compromise": true,
+        "share_of_front_solutions": {
+          "expert": 0.537,
+          "equal": 0.557,
+          "placeholder": 0.648,
+          "expert_without_E": 0.867
+        }
+      },
+      {
+        "cell_index": 38752,
+        "lat": 27.68408,
+        "lon": 85.31573,
+        "municipality": "Lalitpur Metropolitan City",
+        "in_every_compromise": false,
+        "share_of_front_solutions": {
+          "expert": 0.512,
+          "equal": 0.523,
+          "placeholder": 0.648,
+          "expert_without_E": 0.383
+        }
+      },
+      {
+        "cell_index": 39976,
+        "lat": 27.68028,
+        "lon": 85.30058,
+        "municipality": "Lalitpur Metropolitan City",
+        "in_every_compromise": true,
+        "share_of_front_solutions": {
+          "expert": 0.537,
+          "equal": 0.568,
+          "placeholder": 0.648,
+          "expert_without_E": 0.85
+        }
+      },
+      {
+        "cell_index": 40020,
+        "lat": 27.68082,
+        "lon": 85.34518,
+        "municipality": "Kathmandu Metropolitan City",
+        "in_every_compromise": false,
+        "share_of_front_solutions": {
+          "expert": 0.45,
+          "equal": 0.273,
+          "placeholder": 0.38,
+          "expert_without_E": 0.65
+        }
+      },
+      {
+        "cell_index": 40869,
+        "lat": 27.67729,
+        "lon": 85.27731,
+        "municipality": "Kirtipur Municipality",
+        "in_every_compromise": false,
+        "share_of_front_solutions": {
+          "expert": 0.237,
+          "equal": 0.568,
+          "placeholder": 0.648,
+          "expert_without_E": 0.867
+        }
+      },
+      {
+        "cell_index": 41511,
+        "lat": 27.67598,
+        "lon": 85.31788,
+        "municipality": "Lalitpur Metropolitan City",
+        "in_every_compromise": false,
+        "share_of_front_solutions": {
+          "expert": 0.125,
+          "equal": 0.33,
+          "placeholder": 0.254,
+          "expert_without_E": 0.783
+        }
+      },
+      {
+        "cell_index": 42733,
+        "lat": 27.67282,
+        "lon": 85.35544,
+        "municipality": "Madhyapur Thimi Municipality",
+        "in_every_compromise": true,
+        "share_of_front_solutions": {
+          "expert": 0.537,
+          "equal": 0.568,
+          "placeholder": 0.648,
+          "expert_without_E": 0.867
+        }
+      },
+      {
+        "cell_index": 42807,
+        "lat": 27.67369,
+        "lon": 85.43045,
+        "municipality": "Bhaktapur Municipality",
+        "in_every_compromise": false,
+        "share_of_front_solutions": {
+          "expert": 0.537,
+          "equal": 0.568,
+          "placeholder": 0.296,
+          "expert_without_E": 0.833
+        }
+      },
+      {
+        "cell_index": 43283,
+        "lat": 27.67067,
+        "lon": 85.32607,
+        "municipality": "Lalitpur Metropolitan City",
+        "in_every_compromise": false,
+        "share_of_front_solutions": {
+          "expert": 0.388,
+          "equal": 0.568,
+          "placeholder": 0.282,
+          "expert_without_E": 0.767
+        }
+      },
+      {
+        "cell_index": 44154,
+        "lat": 27.66809,
+        "lon": 85.33726,
+        "municipality": "Lalitpur Metropolitan City",
+        "in_every_compromise": true,
+        "share_of_front_solutions": {
+          "expert": 0.537,
+          "equal": 0.568,
+          "placeholder": 0.648,
+          "expert_without_E": 0.867
+        }
+      }
+    ]
+  }
+}

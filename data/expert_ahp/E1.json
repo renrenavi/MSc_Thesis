@@ -1,0 +1,20 @@
+{
+  "expert": "E1",
+  "role": "charge-point operator",
+  "received": "2026-11-05",
+  "scale": "Saaty 1-9; the winner is judged score-times as important as the other criterion; Equal = 1",
+  "criteria_codes": {"P": "population_density", "A": "poi_density", "R": "road_centrality",
+                     "G": "grid_proximity", "E": "station_redundancy"},
+  "answers": [
+    {"pair": "P-A", "winner": "A", "score": 3},
+    {"pair": "P-R", "winner": "R", "score": 8},
+    {"pair": "P-G", "winner": "G", "score": 8},
+    {"pair": "P-E", "winner": "E", "score": 5},
+    {"pair": "A-R", "winner": "R", "score": 9},
+    {"pair": "A-G", "winner": "G", "score": 9},
+    {"pair": "A-E", "winner": "E", "score": 4},
+    {"pair": "R-G", "winner": "Equal", "score": 1},
+    {"pair": "R-E", "winner": "R", "score": 6},
+    {"pair": "G-E", "winner": "G", "score": 6}
+  ]
+}

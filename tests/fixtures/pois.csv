@@ -1,0 +1,11 @@
+osm_type,osm_id,lat,lon,amenity,shop,tourism,office,name
+node,1,27.7020,85.3020,cafe,,,,Fixture Cafe
+node,2,27.7021,85.3021,bank,,,,
+way,3,27.7050,85.3060,college,books,,,Counts Once Although Two Tags
+node,4,27.7051,85.3061,,convenience,,,Small Shop Not Counted
+node,5,27.7052,85.3062,bench,,,,Street Furniture Not Counted
+node,6,27.7053,85.3063,place_of_worship,,,,Not Counted
+node,7,27.7030,85.3040,,,hotel,,Fixture Hotel
+node,8,27.7031,85.3041,,,,company,Fixture Office
+way,1,27.7060,85.3065,,supermarket,,,Same Id As Node 1 But A Way
+node,9,27.9000,85.9000,cafe,,,,Outside The Grid

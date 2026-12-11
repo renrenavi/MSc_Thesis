@@ -1,0 +1,22 @@
+osm_relation_id,osm_name,district,census_dist_code,census_gapa_code,census_name,match_note
+12394684,Shankharapur,Kathmandu,28,1,Shankharapur Municipality,same name
+12394683,Kageshwori Manohara Municipality,Kathmandu,28,2,Kageshwori Manahara Municipality,spelling differs (Manohara / Manahara)
+12394682,Gokarneshwar Municipality,Kathmandu,28,3,Gokarneshwor Municipality,spelling differs (-eshwar / -eshwor)
+12394681,Budhanilkantha Municipality,Kathmandu,28,4,Budhanilkhantha Municipality,spelling differs (-kantha / -khantha)
+12394680,Tokha Municipality,Kathmandu,28,5,Tokha Municipality,same name
+12394679,Tarakeshwar Municipality,Kathmandu,28,6,Tarakeshwor Municipality,spelling differs (-eshwar / -eshwor)
+12394678,Nagarjun Municipality,Kathmandu,28,7,Nagarjun Municipality,same name
+12394677,Kathmandu Metropolitan City,Kathmandu,28,8,Kathmandu Metropolitian City,census spells Metropolitian
+12394676,Kirtipur Municipality,Kathmandu,28,9,Kirtipur Municipality,same name
+12394675,Chandragiri Municipality,Kathmandu,28,10,Chandragiri Municipality,same name
+12394674,Dakshinkali Municipality,Kathmandu,28,11,Dakshinkali Municipality,same name
+10534891,Changunarayan Municipality,Bhaktapur,29,1,Changunarayan Municipality,same name
+7715519,Bhaktapur Municipality,Bhaktapur,29,2,Bhaktapur Municipality,same name
+7715169,Madhyapur Thimi Municipality,Bhaktapur,29,3,Madhyapur Thimi Municipality,same name
+10534890,Suryabinayak Municipality,Bhaktapur,29,4,Suryabinayak Municipality,same name
+10535035,Mahalaxmi Municipality,Lalitpur,30,1,Mahalaxmi Municipality,same name
+10535034,Lalitpur Metropolitan City,Lalitpur,30,2,Lalitpur Metropolitian City,census spells Metropolitian
+10535033,Godawari,Lalitpur,30,3,Godawari Municipality,OSM name lacks the suffix; district checked (Lalitpur)
+10535032,Konjyosom,Lalitpur,30,4,Konjyosom Gaunpalika,OSM name lacks the suffix (Gaunpalika = rural municipality)
+10535031,Mahankal,Lalitpur,30,5,Mahankal Gaunpalika,OSM name lacks the suffix (Gaunpalika = rural municipality)
+10535030,Bagmati,Lalitpur,30,6,Bagmati Gaunpalika,OSM name lacks the suffix (Gaunpalika = rural municipality)

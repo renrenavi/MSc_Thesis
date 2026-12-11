@@ -1,0 +1,8 @@
+{"type": "FeatureCollection", "features": [
+ {"type": "Feature", "properties": {"osm_id": 2, "osm_type": "relation", "admin_level": "7", "name": "East", "name_en": "Fixture East", "name_ne": ""},
+  "geometry": {"type": "MultiPolygon", "coordinates": [[[[85.305, 27.699], [85.3075, 27.699], [85.3075, 27.709], [85.305, 27.709], [85.305, 27.699]]]]}},
+ {"type": "Feature", "properties": {"osm_id": 1, "osm_type": "relation", "admin_level": "7", "name": "West", "name_en": "Fixture West", "name_ne": ""},
+  "geometry": {"type": "MultiPolygon", "coordinates": [[[[85.299, 27.699], [85.305, 27.699], [85.305, 27.709], [85.299, 27.709], [85.299, 27.699]]]]}},
+ {"type": "Feature", "properties": {"osm_id": 3, "osm_type": "relation", "admin_level": "7", "name": "Outside", "name_en": "Fixture Outside The District", "name_ne": ""},
+  "geometry": {"type": "MultiPolygon", "coordinates": [[[[85.3075, 27.699], [85.311, 27.699], [85.311, 27.709], [85.3075, 27.709], [85.3075, 27.699]]]]}}
+]}

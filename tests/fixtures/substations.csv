@@ -1,0 +1,5 @@
+name,district,municipality,lat,lon,status,use_in_model,nea_listed,nea_voltage_levels_kv,nea_capacity_mva,location_confidence,location_method,location_source
+Fixture A,Fixture District,Fixture West,27.703000,85.303000,in service,yes,yes,66/11,60.0,high,name match with OSM substation,OSM way 10
+Fixture B,Fixture District,Fixture East,27.706000,85.306500,in service,yes,yes,132/66/11,90.0,low,locality point only,Nominatim
+,Fixture District,Fixture West,27.701000,85.301000,mapped in OSM; not identified in the NEA grid-substation table,yes,no,,,high,OSM position,OSM node 13
+Fixture Closed,Fixture District,Fixture West,27.707000,85.302000,not in service (capacity removed in FY 2081/82),no,yes,66/11,0.0,high,name match with OSM substation,OSM way 14

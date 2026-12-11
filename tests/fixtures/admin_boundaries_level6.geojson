@@ -1,0 +1,6 @@
+{"type": "FeatureCollection", "features": [
+ {"type": "Feature", "properties": {"osm_id": 50, "osm_type": "relation", "admin_level": "6", "name": "Fixture District", "name_en": "Fixture District", "name_ne": ""},
+  "geometry": {"type": "MultiPolygon", "coordinates": [[[[85.299, 27.699], [85.3075, 27.699], [85.3075, 27.709], [85.299, 27.709], [85.299, 27.699]]]]}},
+ {"type": "Feature", "properties": {"osm_id": 51, "osm_type": "relation", "admin_level": "6", "name": "Another District", "name_en": "Another District", "name_ne": ""},
+  "geometry": {"type": "MultiPolygon", "coordinates": [[[[85.3075, 27.699], [85.320, 27.699], [85.320, 27.709], [85.3075, 27.709], [85.3075, 27.699]]]]}}
+]}

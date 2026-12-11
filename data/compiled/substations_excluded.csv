@@ -1,0 +1,8 @@
+name,nea_voltage_levels_kv,nea_capacity_mva,status,reason_excluded
+Banepa,66/11,45.0,in service,not located: no OSM substation with this name in the study-area box and no locality rule; the name refers to a place outside the three valley districts (to be confirmed)
+Panchkhal,66/11,10.0,in service,not located: no OSM substation with this name in the study-area box and no locality rule; the name refers to a place outside the three valley districts (to be confirmed)
+Bagmati,66/33/11,0.0,not in service (capacity removed in FY 2081/82),not located: no OSM substation with this name in the study-area box and no locality rule; the name refers to a place outside the three valley districts (to be confirmed)
+Samundratar,132/33/11,76.0,in service,not located: no OSM substation with this name in the study-area box and no locality rule; the name refers to a place outside the three valley districts (to be confirmed)
+Trishuli 3B HUB,220/132/33,369.98,in service,not located: no OSM substation with this name in the study-area box and no locality rule; the name refers to a place outside the three valley districts (to be confirmed)
+Chilime HUB,220/132/33,369.98,in service,not located: no OSM substation with this name in the study-area box and no locality rule; the name refers to a place outside the three valley districts (to be confirmed)
+Malekhu,132/33,60.0,in service,not located: no OSM substation with this name in the study-area box and no locality rule; the name refers to a place outside the three valley districts (to be confirmed)

@@ -1,0 +1,725 @@
+{
+  "note": "REAL data, EXPERT weights (E1, E2, E3, E5; n=4) -- provisional until all expert forms are in",
+  "weights_source": {
+    "file": "data\\compiled\\expert_ahp_aggregate.json",
+    "label": "REAL data, EXPERT weights (E1, E2, E3, E5; n=4)"
+  },
+  "data_type": "REAL data, EXPERT weights (E1, E2, E3, E5; n=4)",
+  "grid_cell_size_m": 100.0,
+  "demand_weighting": {
+    "population": 0.7,
+    "poi": 0.3,
+    "form": "w_population * minmax(population) + w_poi * minmax(POI density)",
+    "status": "modelling assumption, see docs/decisions.md"
+  },
+  "gini_excludes_empty_zones": true,
+  "optimiser": {
+    "method": "run_robust (unseeded + greedy-seeded NSGA-II, merged)",
+    "budget": "final",
+    "pop_size": 60,
+    "n_generations": 200,
+    "seed": 42,
+    "seeded_with": [
+      "greedy max-coverage",
+      "exact coverage optimum (ILP)"
+    ],
+    "initial_population": "siting_problem.random_individual"
+  },
+  "n_candidate_cells": 93297,
+  "n_eligible_sites": 15487,
+  "fuzzy_ahp_method": "buckley",
+  "fuzzy_ahp_weights_status": "REAL data, EXPERT weights (E1, E2, E3, E5; n=4)",
+  "fuzzy_ahp_fixed_weights": false,
+  "fuzzy_ahp_weights_by_method_unperturbed": {
+    "buckley": {
+      "population_density": 0.07175790116388786,
+      "poi_density": 0.154933140264125,
+      "road_centrality": 0.3158862279296589,
+      "grid_proximity": 0.36616814969800493,
+      "station_redundancy": 0.09125458094432327
+    },
+    "chang": {
+      "population_density": 0.0,
+      "poi_density": 0.1395012753360904,
+      "road_centrality": 0.4121522371289094,
+      "grid_proximity": 0.44834648753500006,
+      "station_redundancy": 0.0
+    }
+  },
+  "fuzzy_ahp_mean_weights_chang_monte_carlo": {
+    "population_density": 0.0,
+    "poi_density": 0.13825970672173904,
+    "road_centrality": 0.4118445620565555,
+    "grid_proximity": 0.449235478908855,
+    "station_redundancy": 0.0006602523128507705
+  },
+  "fuzzy_ahp_consistency_of_matrix_used": {
+    "n": 5,
+    "lambda_max": 5.039210067850197,
+    "consistency_index": 0.009802516962549301,
+    "random_index": 1.12,
+    "consistency_ratio": 0.008752247287990447,
+    "acceptable": true
+  },
+  "fuzzy_ahp_mean_weights": {
+    "population_density": 0.07160817814179621,
+    "poi_density": 0.15471315651221912,
+    "road_centrality": 0.315088059613783,
+    "grid_proximity": 0.3668053684926941,
+    "station_redundancy": 0.09178523723950706
+  },
+  "fuzzy_ahp_weight_std": {
+    "population_density": 0.001953968816099976,
+    "poi_density": 0.00432985554541181,
+    "road_centrality": 0.007168299664076182,
+    "grid_proximity": 0.008418879499569345,
+    "station_redundancy": 0.003392600144472543
+  },
+  "greedy_baseline": {
+    "coverage_pct": 28.071435844598202,
+    "gini": 0.6470446676046214
+  },
+  "exact_coverage_optimum": {
+    "coverage_pct": 15.878794615868372,
+    "gini": 0.6210382000542085,
+    "proven_optimal": false,
+    "status": "solver time limit reached: best solution it found, NOT the optimum"
+  },
+  "hypervolume": 17.850074660979715,
+  "pareto_front_size": 80,
+  "coverage_range_pct": [
+    15.123213308150731,
+    28.071435844598202
+  ],
+  "gini_range": [
+    0.31446615190344396,
+    0.6470446676046214
+  ],
+  "equity_zones": "21 municipalities of the three valley districts (OSM admin_level 7)",
+  "real_data": {
+    "layers": {
+      "files": {
+        "population": "data/raw/worldpop/study_area_npl_ppp_2020_UNadj_constrained.csv",
+        "pois": "data/raw/osm_study_area/pois.csv",
+        "roads": "data/raw/osm_study_area/road_network.csv",
+        "substations": "data/compiled/substations.csv",
+        "stations": "data/compiled/charger_sites.csv",
+        "zones": "data/raw/osm_study_area/admin_boundaries_level7.geojson",
+        "districts": "data/raw/osm_study_area/admin_boundaries_level6.geojson",
+        "census": "data/raw/census/Indv01_PopulationBySex.csv",
+        "census_match": "data/compiled/census_municipality_match.csv"
+      },
+      "study_area_bbox_south_west_north_east": [
+        27.4,
+        85.18,
+        27.83,
+        85.57
+      ],
+      "zones": {
+        "admin_level": 7,
+        "districts": [
+          "Kathmandu",
+          "Lalitpur",
+          "Bhaktapur"
+        ],
+        "municipalities_in_file": 43,
+        "municipalities_in_study_area": 21,
+        "municipalities": [
+          {
+            "name": "Madhyapur Thimi Municipality",
+            "district": "Bhaktapur",
+            "osm_relation_id": 7715169,
+            "outline_area_km2": 10.92,
+            "area_on_grid_km2": 10.94
+          },
+          {
+            "name": "Bhaktapur Municipality",
+            "district": "Bhaktapur",
+            "osm_relation_id": 7715519,
+            "outline_area_km2": 6.59,
+            "area_on_grid_km2": 6.63
+          },
+          {
+            "name": "Suryabinayak Municipality",
+            "district": "Bhaktapur",
+            "osm_relation_id": 10534890,
+            "outline_area_km2": 42.29,
+            "area_on_grid_km2": 42.25
+          },
+          {
+            "name": "Changunarayan Municipality",
+            "district": "Bhaktapur",
+            "osm_relation_id": 10534891,
+            "outline_area_km2": 62.62,
+            "area_on_grid_km2": 62.59
+          },
+          {
+            "name": "Bagmati",
+            "district": "Lalitpur",
+            "osm_relation_id": 10535030,
+            "outline_area_km2": 111.72,
+            "area_on_grid_km2": 111.75
+          },
+          {
+            "name": "Mahankal",
+            "district": "Lalitpur",
+            "osm_relation_id": 10535031,
+            "outline_area_km2": 81.82,
+            "area_on_grid_km2": 81.79
+          },
+          {
+            "name": "Konjyosom",
+            "district": "Lalitpur",
+            "osm_relation_id": 10535032,
+            "outline_area_km2": 44.22,
+            "area_on_grid_km2": 44.21
+          },
+          {
+            "name": "Godawari",
+            "district": "Lalitpur",
+            "osm_relation_id": 10535033,
+            "outline_area_km2": 95.99,
+            "area_on_grid_km2": 96.01
+          },
+          {
+            "name": "Lalitpur Metropolitan City",
+            "district": "Lalitpur",
+            "osm_relation_id": 10535034,
+            "outline_area_km2": 36.16,
+            "area_on_grid_km2": 36.14
+          },
+          {
+            "name": "Mahalaxmi Municipality",
+            "district": "Lalitpur",
+            "osm_relation_id": 10535035,
+            "outline_area_km2": 26.47,
+            "area_on_grid_km2": 26.49
+          },
+          {
+            "name": "Dakshinkali Municipality",
+            "district": "Kathmandu",
+            "osm_relation_id": 12394674,
+            "outline_area_km2": 42.55,
+            "area_on_grid_km2": 42.54
+          },
+          {
+            "name": "Chandragiri Municipality",
+            "district": "Kathmandu",
+            "osm_relation_id": 12394675,
+            "outline_area_km2": 43.79,
+            "area_on_grid_km2": 43.73
+          },
+          {
+            "name": "Kirtipur Municipality",
+            "district": "Kathmandu",
+            "osm_relation_id": 12394676,
+            "outline_area_km2": 14.76,
+            "area_on_grid_km2": 14.77
+          },
+          {
+            "name": "Kathmandu Metropolitan City",
+            "district": "Kathmandu",
+            "osm_relation_id": 12394677,
+            "outline_area_km2": 49.55,
+            "area_on_grid_km2": 49.52
+          },
+          {
+            "name": "Nagarjun Municipality",
+            "district": "Kathmandu",
+            "osm_relation_id": 12394678,
+            "outline_area_km2": 30.32,
+            "area_on_grid_km2": 30.32
+          },
+          {
+            "name": "Tarakeshwar Municipality",
+            "district": "Kathmandu",
+            "osm_relation_id": 12394679,
+            "outline_area_km2": 34.88,
+            "area_on_grid_km2": 34.86
+          },
+          {
+            "name": "Tokha Municipality",
+            "district": "Kathmandu",
+            "osm_relation_id": 12394680,
+            "outline_area_km2": 16.97,
+            "area_on_grid_km2": 16.95
+          },
+          {
+            "name": "Budhanilkantha Municipality",
+            "district": "Kathmandu",
+            "osm_relation_id": 12394681,
+            "outline_area_km2": 35.05,
+            "area_on_grid_km2": 35.14
+          },
+          {
+            "name": "Gokarneshwar Municipality",
+            "district": "Kathmandu",
+            "osm_relation_id": 12394682,
+            "outline_area_km2": 58.46,
+            "area_on_grid_km2": 58.43
+          },
+          {
+            "name": "Kageshwori Manohara Municipality",
+            "district": "Kathmandu",
+            "osm_relation_id": 12394683,
+            "outline_area_km2": 27.61,
+            "area_on_grid_km2": 27.64
+          },
+          {
+            "name": "Shankharapur",
+            "district": "Kathmandu",
+            "osm_relation_id": 12394684,
+            "outline_area_km2": 60.29,
+            "area_on_grid_km2": 60.27
+          }
+        ],
+        "grid_cells_in_box": 185024,
+        "grid_cells_in_study_area": 93297
+      },
+      "population": {
+        "source_cells": 37198,
+        "source_total": 5696074.844699999,
+        "rescaled_to": "census 2021 by municipality",
+        "municipalities": [
+          {
+            "name": "Madhyapur Thimi Municipality",
+            "worldpop": 86662.8,
+            "census": 119756.0,
+            "factor": 1.3819
+          },
+          {
+            "name": "Bhaktapur Municipality",
+            "worldpop": 75840.4,
+            "census": 79136.0,
+            "factor": 1.0435
+          },
+          {
+            "name": "Suryabinayak Municipality",
+            "worldpop": 76708.9,
+            "census": 140085.0,
+            "factor": 1.8262
+          },
+          {
+            "name": "Changunarayan Municipality",
+            "worldpop": 62812.2,
+            "census": 88083.0,
+            "factor": 1.4023
+          },
+          {
+            "name": "Bagmati",
+            "worldpop": 13175.5,
+            "census": 11353.0,
+            "factor": 0.8617
+          },
+          {
+            "name": "Mahankal",
+            "worldpop": 7512.8,
+            "census": 8122.0,
+            "factor": 1.0811
+          },
+          {
+            "name": "Konjyosom",
+            "worldpop": 4549.6,
+            "census": 8989.0,
+            "factor": 1.9758
+          },
+          {
+            "name": "Godawari",
+            "worldpop": 80730.3,
+            "census": 97633.0,
+            "factor": 1.2094
+          },
+          {
+            "name": "Lalitpur Metropolitan City",
+            "worldpop": 306794.3,
+            "census": 294098.0,
+            "factor": 0.9586
+          },
+          {
+            "name": "Mahalaxmi Municipality",
+            "worldpop": 64391.5,
+            "census": 123116.0,
+            "factor": 1.912
+          },
+          {
+            "name": "Dakshinkali Municipality",
+            "worldpop": 75873.4,
+            "census": 26372.0,
+            "factor": 0.3476
+          },
+          {
+            "name": "Chandragiri Municipality",
+            "worldpop": 231414.1,
+            "census": 136860.0,
+            "factor": 0.5914
+          },
+          {
+            "name": "Kirtipur Municipality",
+            "worldpop": 187268.3,
+            "census": 81578.0,
+            "factor": 0.4356
+          },
+          {
+            "name": "Kathmandu Metropolitan City",
+            "worldpop": 2753443.3,
+            "census": 862400.0,
+            "factor": 0.3132
+          },
+          {
+            "name": "Nagarjun Municipality",
+            "worldpop": 165002.9,
+            "census": 115437.0,
+            "factor": 0.6996
+          },
+          {
+            "name": "Tarakeshwar Municipality",
+            "worldpop": 207107.1,
+            "census": 151479.0,
+            "factor": 0.7314
+          },
+          {
+            "name": "Tokha Municipality",
+            "worldpop": 289581.2,
+            "census": 133755.0,
+            "factor": 0.4619
+          },
+          {
+            "name": "Budhanilkantha Municipality",
+            "worldpop": 342044.1,
+            "census": 177557.0,
+            "factor": 0.5191
+          },
+          {
+            "name": "Gokarneshwar Municipality",
+            "worldpop": 325620.5,
+            "census": 149366.0,
+            "factor": 0.4587
+          },
+          {
+            "name": "Kageshwori Manohara Municipality",
+            "worldpop": 186980.6,
+            "census": 130433.0,
+            "factor": 0.6976
+          },
+          {
+            "name": "Shankharapur",
+            "worldpop": 72751.0,
+            "census": 29318.0,
+            "factor": 0.403
+          }
+        ],
+        "worldpop_total_in_municipalities": 5616264.8,
+        "census_total": 2964926.0,
+        "pixels_outside_every_municipality": 3534,
+        "after_rescaling_total": 3044736.1581000006,
+        "on_grid_total": 3043736.8144,
+        "in_study_area_total": 2965812.730952295
+      },
+      "poi": {
+        "features_in_file": 44540,
+        "ev_relevant_features": 16236,
+        "ev_relevant_by_first_matching_tag": {
+          "amenity": 9920,
+          "shop": 1016,
+          "tourism": 2101,
+          "office": 3199
+        },
+        "on_grid": 16232,
+        "in_study_area": 14843
+      },
+      "substations": {
+        "used": 17,
+        "from_nea_table": 12,
+        "osm_only": 5,
+        "by_location_confidence": {
+          "high": 11,
+          "medium": 2,
+          "Avi-supplied, Google Maps": 4
+        },
+        "low_confidence_names": []
+      },
+      "existing_stations": {
+        "sites": 74,
+        "by_verification_status": {
+          "confirmed by 2+ sources": 20,
+          "single source": 54
+        },
+        "note": "candidate records from public listings; none verified on the ground"
+      },
+      "roads": {
+        "ways_in_file": 54603,
+        "motorable_ways": 39460,
+        "nodes": 545019,
+        "edges": 557413,
+        "total_length_km": 8935.3366866915,
+        "connected_parts": 311,
+        "nodes_in_largest_part": 526989,
+        "share_of_nodes_in_largest_part": 0.966918584489715,
+        "sampled_sources": 200,
+        "cells_with_a_road_within_snap_distance": 112746,
+        "study_area_cells_with_a_road_within_snap_distance": 57171
+      }
+    },
+    "sanity_checks": {
+      "data_type": "REAL data, PLACEHOLDER AHP weights",
+      "raw_layers": {
+        "population_per_cell": {
+          "min": 0.0,
+          "max": 891.0138293026527,
+          "mean": 31.78893995468552,
+          "median": 0.0,
+          "share_of_cells_zero": 0.6519180681050838
+        },
+        "ev_relevant_pois_per_cell": {
+          "min": 0.0,
+          "max": 59.0,
+          "mean": 0.15909407590812139,
+          "median": 0.0,
+          "share_of_cells_zero": 0.9442425801472716
+        },
+        "distance_to_substation_m": {
+          "min": 14.049062998637188,
+          "max": 29718.091474471286,
+          "mean": 8726.6255039306,
+          "median": 6379.644192722819,
+          "share_of_cells_zero": 0.0
+        }
+      },
+      "criterion_layers_0_to_1": {
+        "population_density": {
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.03567726886973793,
+          "median": 0.0,
+          "share_of_cells_zero": 0.6519180681050838
+        },
+        "poi_density": {
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.015385830213149404,
+          "median": 0.0,
+          "share_of_cells_zero": 0.9442425801472716
+        },
+        "road_centrality": {
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.37484337938990014,
+          "median": 0.4540739856041478,
+          "share_of_cells_zero": 0.38721502299109295
+        },
+        "grid_proximity": {
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.7066871801406098,
+          "median": 0.7856993657110594,
+          "share_of_cells_zero": 1.0718458256964318e-05
+        },
+        "station_redundancy": {
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.2673525691347304,
+          "median": 0.17503065199287787,
+          "share_of_cells_zero": 1.0718458256964318e-05
+        }
+      },
+      "n_cells": 93297,
+      "n_eligible_sites": 15487,
+      "zones": {
+        "n_zones": 21,
+        "zones_with_zero_demand": 0,
+        "zones_with_no_eligible_site": 6,
+        "zones_without_eligible_site": [
+          "Bagmati",
+          "Mahankal",
+          "Konjyosom",
+          "Godawari",
+          "Dakshinkali Municipality",
+          "Shankharapur"
+        ],
+        "per_zone": [
+          {
+            "name": "Madhyapur Thimi Municipality",
+            "cells": 1094,
+            "eligible_sites": 282,
+            "share_of_demand": 0.04383245833348052
+          },
+          {
+            "name": "Bhaktapur Municipality",
+            "cells": 663,
+            "eligible_sites": 588,
+            "share_of_demand": 0.02658574660652164
+          },
+          {
+            "name": "Suryabinayak Municipality",
+            "cells": 4225,
+            "eligible_sites": 541,
+            "share_of_demand": 0.04178307732339632
+          },
+          {
+            "name": "Changunarayan Municipality",
+            "cells": 6259,
+            "eligible_sites": 738,
+            "share_of_demand": 0.02659680380540453
+          },
+          {
+            "name": "Bagmati",
+            "cells": 11175,
+            "eligible_sites": 0,
+            "share_of_demand": 0.003319159257931967
+          },
+          {
+            "name": "Mahankal",
+            "cells": 8179,
+            "eligible_sites": 0,
+            "share_of_demand": 0.0025326240281253226
+          },
+          {
+            "name": "Konjyosom",
+            "cells": 4421,
+            "eligible_sites": 0,
+            "share_of_demand": 0.0026035941717198483
+          },
+          {
+            "name": "Godawari",
+            "cells": 9601,
+            "eligible_sites": 0,
+            "share_of_demand": 0.02963444482678186
+          },
+          {
+            "name": "Lalitpur Metropolitan City",
+            "cells": 3614,
+            "eligible_sites": 2100,
+            "share_of_demand": 0.10376146414627829
+          },
+          {
+            "name": "Mahalaxmi Municipality",
+            "cells": 2649,
+            "eligible_sites": 209,
+            "share_of_demand": 0.03669940613069181
+          },
+          {
+            "name": "Dakshinkali Municipality",
+            "cells": 4254,
+            "eligible_sites": 0,
+            "share_of_demand": 0.00803054851580223
+          },
+          {
+            "name": "Chandragiri Municipality",
+            "cells": 4373,
+            "eligible_sites": 1891,
+            "share_of_demand": 0.04122753387844822
+          },
+          {
+            "name": "Kirtipur Municipality",
+            "cells": 1477,
+            "eligible_sites": 526,
+            "share_of_demand": 0.03235308761321792
+          },
+          {
+            "name": "Kathmandu Metropolitan City",
+            "cells": 4952,
+            "eligible_sites": 4527,
+            "share_of_demand": 0.32124000088486315
+          },
+          {
+            "name": "Nagarjun Municipality",
+            "cells": 3032,
+            "eligible_sites": 890,
+            "share_of_demand": 0.03431758949215128
+          },
+          {
+            "name": "Tarakeshwar Municipality",
+            "cells": 3486,
+            "eligible_sites": 120,
+            "share_of_demand": 0.04429929538373126
+          },
+          {
+            "name": "Tokha Municipality",
+            "cells": 1695,
+            "eligible_sites": 188,
+            "share_of_demand": 0.05157132163758788
+          },
+          {
+            "name": "Budhanilkantha Municipality",
+            "cells": 3514,
+            "eligible_sites": 1710,
+            "share_of_demand": 0.055474338518036403
+          },
+          {
+            "name": "Gokarneshwar Municipality",
+            "cells": 5843,
+            "eligible_sites": 410,
+            "share_of_demand": 0.0453330433359793
+          },
+          {
+            "name": "Kageshwori Manohara Municipality",
+            "cells": 2764,
+            "eligible_sites": 767,
+            "share_of_demand": 0.03915575630343194
+          },
+          {
+            "name": "Shankharapur",
+            "cells": 6027,
+            "eligible_sites": 0,
+            "share_of_demand": 0.009648705806417981
+          }
+        ]
+      }
+    }
+  },
+  "grid_proximity_proxy": {
+    "max_distance_m": 2500.0,
+    "distance": "straight line from the cell centre to the nearest substation",
+    "status": "proxy for grid-connection feasibility, not a network model"
+  },
+  "equity_objective": "Gini of each zone's DEMAND coverage rate (covered demand / zone demand); zones with zero demand are left out, zones that cannot be reached count at 0",
+  "zone_coverage_rates": {
+    "highest_coverage": {
+      "front_coverage_pct": 28.071435844598202,
+      "front_gini": 0.6470446676046214,
+      "n_stations": 40,
+      "demand_coverage_pct": 28.07143584459822,
+      "population_coverage_pct": 25.517260834105294,
+      "gini_of_demand_rates": 0.6470446676046214,
+      "gini_of_population_rates": 0.6486137593667944,
+      "zones_in_gini": 21,
+      "zones_with_population": 21,
+      "zones_with_rate_zero": 9,
+      "zones_without_eligible_site": 6
+    },
+    "compromise": {
+      "front_coverage_pct": 23.195856067939662,
+      "front_gini": 0.4251505093557865,
+      "n_stations": 40,
+      "demand_coverage_pct": 23.19585606793967,
+      "population_coverage_pct": 22.16552309988071,
+      "gini_of_demand_rates": 0.4251505093557865,
+      "gini_of_population_rates": 0.4267451165848648,
+      "zones_in_gini": 21,
+      "zones_with_population": 21,
+      "zones_with_rate_zero": 7,
+      "zones_without_eligible_site": 6
+    },
+    "most_equitable": {
+      "front_coverage_pct": 15.123213308150731,
+      "front_gini": 0.31446615190344396,
+      "n_stations": 39,
+      "demand_coverage_pct": 15.123213308150731,
+      "population_coverage_pct": 14.717787949725402,
+      "gini_of_demand_rates": 0.31446615190344396,
+      "gini_of_population_rates": 0.3156297318180235,
+      "zones_in_gini": 21,
+      "zones_with_population": 21,
+      "zones_with_rate_zero": 6,
+      "zones_without_eligible_site": 6
+    }
+  },
+  "existing_sites": {
+    "n_sites": 74,
+    "coverage_pct": 26.358982156284828,
+    "gini": 0.5827405099004973,
+    "dominated_by_front": true
+  },
+  "runtime_seconds": 463.5,
+  "peak_memory_mb": 598.6
+}

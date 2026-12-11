@@ -1,0 +1,207 @@
+{
+  "note": "Not a finding. Siting layers: REAL data, EXPERT weights (E1, E2, E3, E5; n=4). Bass input: real but reconciled from secondary sources. The spatial pattern of future demand comes from an ASSUMED periphery blend, which alone produces the change in coverage across horizons.",
+  "periphery_blend_by_horizon": {
+    "2024 (baseline)": 0.0,
+    "2030": 0.3,
+    "2035": 0.5
+  },
+  "optimiser_budget": {
+    "setting": "final",
+    "pop_size": 60,
+    "n_generations": 200
+  },
+  "equity_zones": "21 municipalities of the three valley districts (OSM admin_level 7)",
+  "data_type": {
+    "siting_layers": "REAL data, EXPERT weights (E1, E2, E3, E5; n=4)",
+    "future_demand_pattern": "ASSUMED periphery blend (not estimated from data)",
+    "bass_input": "REAL, reconciled from secondary sources (partly back-calculated / estimated)"
+  },
+  "demand_weighting": {
+    "population": 0.7,
+    "poi": 0.3,
+    "form": "w_population * minmax(population) + w_poi * minmax(POI density)",
+    "status": "modelling assumption, see docs/decisions.md"
+  },
+  "grid_cell_size_m": 100.0,
+  "bass_primary_method": "literature prior (p, q from Becker et al. 2009 via Massiani & Gohs 2015; only m fitted)",
+  "growth_factor_from_2024": {
+    "2030": {
+      "primary": 9.656034343475227,
+      "low": 8.626644839905396,
+      "high": 12.781308495141966,
+      "by_literature_p": {
+        "0.01": 12.781308495141966,
+        "0.02": 9.656034343475227,
+        "0.025": 8.626644839905396
+      },
+      "direct_fit_comparison": 11.975825572117134
+    },
+    "2035": {
+      "primary": 15.55740212503035,
+      "low": 12.817897983797314,
+      "high": 27.735491295258395,
+      "by_literature_p": {
+        "0.01": 27.735491295258395,
+        "0.02": 15.55740212503035,
+        "0.025": 12.817897983797314
+      },
+      "direct_fit_comparison": 24.51293064236676
+    }
+  },
+  "vehicle_scope": "four-wheeled EVs (cars, taxis, jeeps/vans, microbuses, buses); two- and three-wheelers are out of scope",
+  "growth_factor_note": "The primary growth factors come from the literature-prior Bass curve. With p and q fixed they do not depend on the market potential m, so they are the same for four-wheelers as for all EVs; only the start year T0 and the literature range of p matter. The direct fit shown for comparison is on the ALL-EV series.",
+  "four_wheeler_projection": {
+    "method": "literature-prior Bass curve scaled to one sourced stock figure; not a fit",
+    "stock_figure": {
+      "year": 2023,
+      "taxis": 500,
+      "cars": 12071,
+      "microbus_jeep_van": 2032,
+      "buses": 102,
+      "source": "ISET-Nepal (2024), Electric Mobility in Nepal, Table 1, citing DoTM (2024)",
+      "four_wheelers_total": 14705
+    },
+    "start_year_t0": 2022,
+    "q": 0.4,
+    "primary_p": 0.02,
+    "by_literature_p": {
+      "0.01": {
+        "implied_market_potential_m": 1204294.271942678,
+        "projected_stock": {
+          "2024": 36196.772754644066,
+          "2030": 462642.11910565547,
+          "2035": 1003935.275652877
+        }
+      },
+      "0.02": {
+        "implied_market_potential_m": 606329.0318388992,
+        "projected_stock": {
+          "2024": 35765.29797196871,
+          "2030": 345350.9455219547,
+          "2035": 556415.1226714497
+        }
+      },
+      "0.025": {
+        "implied_market_potential_m": 486739.59639412834,
+        "projected_stock": {
+          "2024": 35554.61963263724,
+          "2030": 306717.0759886891,
+          "2035": 455735.4873038612
+        }
+      }
+    }
+  },
+  "bass_literature_prior": {
+    "p": 0.02,
+    "q": 0.4,
+    "m": 363974.4196234662,
+    "r2": 0.994761159825699,
+    "n_points": 6.0,
+    "method": "literature_prior (Becker et al. 2009 via Massiani & Gohs 2015)"
+  },
+  "bass_direct_fit": {
+    "p": 0.011614824124033031,
+    "q": 0.3941910248225016,
+    "m": 606846.3100056463,
+    "r2": 0.9952476164707353,
+    "n_points": 6.0,
+    "method": "direct_fit"
+  },
+  "fixed_2024_layouts_on_later_demand": [
+    {
+      "label": "2024 (baseline)",
+      "highest_coverage": {
+        "coverage_pct": 28.071435844598202,
+        "gini": 0.6470446676046214
+      },
+      "compromise": {
+        "coverage_pct": 23.195856067939662,
+        "gini": 0.4251505093557865
+      },
+      "reoptimised": {
+        "highest_coverage": {
+          "coverage_pct": 28.071435844598202
+        },
+        "compromise": {
+          "coverage_pct": 23.195856067939662,
+          "gini": 0.4251505093557865
+        }
+      }
+    },
+    {
+      "label": "2030",
+      "highest_coverage": {
+        "coverage_pct": 20.68412194385066,
+        "gini": 0.6490284115099599
+      },
+      "compromise": {
+        "coverage_pct": 17.24742112285922,
+        "gini": 0.43472616039171186
+      },
+      "reoptimised": {
+        "highest_coverage": {
+          "coverage_pct": 20.684588737097695
+        },
+        "compromise": {
+          "coverage_pct": 16.350416355874124,
+          "gini": 0.40743667958890695
+        }
+      }
+    },
+    {
+      "label": "2035",
+      "highest_coverage": {
+        "coverage_pct": 15.759246010018963,
+        "gini": 0.6598349646577548
+      },
+      "compromise": {
+        "coverage_pct": 13.281797826138927,
+        "gini": 0.45721035541855654
+      },
+      "reoptimised": {
+        "highest_coverage": {
+          "coverage_pct": 15.760191917095817
+        },
+        "compromise": {
+          "coverage_pct": 13.30387615609446,
+          "gini": 0.46125240129620737
+        }
+      }
+    }
+  ],
+  "horizons": [
+    {
+      "label": "2024 (baseline)",
+      "demand_scale": 1.0,
+      "compromise_coverage_pct": 23.195856067939662,
+      "compromise_gini": 0.4251505093557865,
+      "n_stations": 40,
+      "front_size": 80,
+      "coverage_max_pct": 28.071435844598202,
+      "gini_min": 0.31446615190344396,
+      "hypervolume": 17.85007466097972
+    },
+    {
+      "label": "2030",
+      "demand_scale": 9.656034343475227,
+      "compromise_coverage_pct": 16.350416355874124,
+      "compromise_gini": 0.40743667958890695,
+      "n_stations": 40,
+      "front_size": 72,
+      "coverage_max_pct": 20.684588737097695,
+      "gini_min": 0.3271294997821525,
+      "hypervolume": 12.999949378316641
+    },
+    {
+      "label": "2035",
+      "demand_scale": 15.55740212503035,
+      "compromise_coverage_pct": 13.30387615609446,
+      "compromise_gini": 0.46125240129620737,
+      "n_stations": 40,
+      "front_size": 74,
+      "coverage_max_pct": 15.760191917095817,
+      "gini_min": 0.36180558280555786,
+      "hypervolume": 9.522179385111752
+    }
+  ]
+}

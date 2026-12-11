@@ -1,0 +1,28 @@
+cell_index,lat,lon,municipality,in_every_compromise,share_of_front_expert,share_of_front_equal,share_of_front_placeholder,share_of_front_expert_without_E
+17208,27.74623,85.30564,Tarakeshwar Municipality,1,0.537,0.568,0.648,0.867
+19307,27.74025,85.33312,Kathmandu Metropolitan City,0,0.388,0.477,0.507,0.867
+19587,27.73907,85.31083,Tokha Municipality,0,0.537,0.568,0.268,0.817
+19596,27.73919,85.31995,Tokha Municipality,0,0.438,0.568,0.606,0.85
+22029,27.73188,85.31297,Kathmandu Metropolitan City,0,0.362,0.5,0.127,0.683
+22074,27.73243,85.3586,Budhanilkantha Municipality,0,0.537,0.068,0.648,0.85
+22349,27.73121,85.33225,Kathmandu Metropolitan City,0,0.537,0.386,0.549,0.867
+22923,27.72905,85.30287,Kathmandu Metropolitan City,1,0.537,0.568,0.648,0.833
+25049,27.72282,85.31006,Kathmandu Metropolitan City,0,0.537,0.045,0.169,0.867
+25412,27.72253,85.36078,Kathmandu Metropolitan City,0,0.537,0.239,0.62,0.867
+26016,27.72037,85.3314,Kathmandu Metropolitan City,1,0.537,0.568,0.648,0.867
+26348,27.71965,85.34662,Kathmandu Metropolitan City,1,0.537,0.568,0.648,0.867
+26623,27.7182,85.30101,Kathmandu Metropolitan City,0,0.5,0.466,0.577,0.7
+27898,27.7147,85.31019,Kathmandu Metropolitan City,0,0.537,0.409,0.634,0.867
+32381,27.70225,85.32559,Kathmandu Metropolitan City,1,0.463,0.466,0.648,0.867
+35614,27.69318,85.32167,Kathmandu Metropolitan City,0,0.212,0.239,0.296,0.35
+36598,27.69059,85.33185,Kathmandu Metropolitan City,1,0.537,0.568,0.648,0.867
+37198,27.68845,85.30451,Lalitpur Metropolitan City,1,0.537,0.557,0.648,0.867
+38752,27.68408,85.31573,Lalitpur Metropolitan City,0,0.512,0.523,0.648,0.383
+39976,27.68028,85.30058,Lalitpur Metropolitan City,1,0.537,0.568,0.648,0.85
+40020,27.68082,85.34518,Kathmandu Metropolitan City,0,0.45,0.273,0.38,0.65
+40869,27.67729,85.27731,Kirtipur Municipality,0,0.237,0.568,0.648,0.867
+41511,27.67598,85.31788,Lalitpur Metropolitan City,0,0.125,0.33,0.254,0.783
+42733,27.67282,85.35544,Madhyapur Thimi Municipality,1,0.537,0.568,0.648,0.867
+42807,27.67369,85.43045,Bhaktapur Municipality,0,0.537,0.568,0.296,0.833
+43283,27.67067,85.32607,Lalitpur Metropolitan City,0,0.388,0.568,0.282,0.767
+44154,27.66809,85.33726,Lalitpur Metropolitan City,1,0.537,0.568,0.648,0.867
